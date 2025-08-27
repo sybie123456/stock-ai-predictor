@@ -1,0 +1,9 @@
+# Full runtime including optional deep learning frameworks
+# Prefer installing in a dedicated virtualenv.
+-r requirements-min.txt
+xgboost
+lightgbm
+catboost
+tensorflow
+keras
+torch

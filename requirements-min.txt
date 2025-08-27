@@ -1,0 +1,17 @@
+# Minimal runtime (compatible with Python 3.11–3.13)
+python-dotenv
+numpy
+pandas
+scikit-learn
+yfinance
+alpha_vantage
+finnhub-python
+newsapi-python
+ta
+vaderSentiment
+nltk
+statsmodels
+joblib
+tqdm
+matplotlib
+plotly
